@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="nav-Header">
+        <a class="bmo-logo" href="forside.html">
+            <img src="../Assecories/logo/logo_2.png" alt="BMO logo">
+        </a>
+        <nav>
+            <a href="forside.html">Forside</a>
+            <a href="bollebasen.html">Bollebasen</a>
+            <a href="community.html">Community</a>
+            <hr>
+        </nav>
+    </div>
+</header>
+
+<main class="bodyCommunity">
+
+    <div class="C-boks1">
+
+        <section class="container">
+            <h1>Skriv din BMO anmeldelse</h1>
+            <p>Giv karakterer fra 1 til 6. Dine scorer bliver udregnet automatisk.</p>
+        </section>
+
+        <div class="community-layout">
+
+            <div class="bageriDropdown">
+
+                <form id="anmeldelseForm">
+
+                    <label for="bagerier">Vælg besøgte bageri</label>
+                    <select id="bagerier" name="bageri_id" required>
+                        <option value="">Vælg et bageri</option>
+                    </select>
+
+                    <label for="oste_type">Ostetype (valgfri)</label>
+                    <select id="oste_type">
+                        <option value="">Ved ikke</option>
+                        <option>Vesterhavsost</option>
+                        <option>Gammel Knas</option>
+                        <option>Danbo</option>
+                        <option>Comté</option>
+                        <option>Havarti</option>
+                        <option>Andet</option>
+                    </select>
+
+                    <label for="pris_bmo">Pris for BMO i kr. (valgfri)</label>
+                    <input type="number" id="pris_bmo" min="0" max="500" step="0.5" inputmode="decimal">
+
+                    <label for="pris_kit">Pris for hele oplevelsen i kr. (valgfri)</label>
+                    <input type="number" id="pris_kit" min="0" max="500" step="0.5" inputmode="decimal">
+
+                    <label for="kommentar">Kommentar (valgfri)</label>
+                    <textarea id="kommentar" name="kommentar" rows="3" maxlength="500"></textarea>
+
+                    <div class="karakter-label">
+
+                        <div>
+                            <label for="bolle">Bolle</label>
+                            <input type="number" id="bolle" min="1" max="6" step="0.5" inputmode="decimal">
+                        </div>
+
+                        <div>
+                            <label for="ost">Ost</label>
+                            <input type="number" id="ost" min="1" max="6" step="0.5" inputmode="decimal">
+                        </div>
+
+                        <div>
+                            <label for="smoer">Smør</label>
+                            <input type="number" id="smoer" min="1" max="6" step="0.5" inputmode="decimal">
+                        </div>
+
+                        <div>
+                            <label for="kaffe">Kaffe</label>
+                            <input type="number" id="kaffe" min="1" max="6" step="0.5" inputmode="decimal">
+                        </div>
+
+                        <div>
+                            <label for="soedt">Sødt</label>
+                            <input type="number" id="soedt" min="1" max="6" step="0.5" inputmode="decimal">
+                        </div>
+
+                    </div>
+
+                    <p class="fejl" id="fejlTekst" role="alert"></p>
+
+                    <section class="resultat">
+
+                        <div class="bmo-resultat">
+                            <div class="score-boks" id="bmoBoks">
+                                <span class="score-tal" id="bmoResultat">-</span>
+                                <span class="score-info" id="bmoInfo">Udfyld bolle, ost, smør.</span>
+                            </div>
+                        </div>
+
+                        <div class="kit-resultat">
+                            <div class="score-boks" id="kitBoks">
+                                <span class="score-tal" id="kitResultat">-</span>
+                                <span class="score-info" id="kitInfo">Udfyld alle fem karakterer.</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" id="sendKnap">Send anmeldelse</button>
+                        <p id="beskedTekst" role="status"></p>
+                    </section>
+
+
+
+                </form>
+
+            </div>
+            <div class="bmoRadarBox">
+                <canvas id="brugerBMO"></canvas>
+            </div>
+
+
+
+        </div>
+
+    </div>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+<script src="community.js"></script>
+
+</body>
+</html>
