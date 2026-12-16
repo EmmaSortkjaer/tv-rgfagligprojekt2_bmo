@@ -1,0 +1,783 @@
+* {
+    box-sizing: border-box;
+}
+
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #FFF8F0;
+    color: #845024;
+    font-family: "Comic Sans MS";
+}
+
+img {
+    max-width: 100%;
+}
+
+canvas {
+    max-width: 100%;
+}
+
+/* forside.html */
+
+.main-header {
+    background: #ffeede;
+    display: block;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-header hr{
+    margin-bottom: -2rem;
+}
+
+.hero-header {
+    text-align: center;
+    padding: 2rem;
+    background-color: #ffeede;
+
+}
+
+.hero{
+    margin-bottom: -2rem;
+}
+
+.hero-header img {
+    width: 20rem;
+    height:20rem;
+}
+
+.bmo-logo {
+    width: 7rem;
+    height: 7rem;
+    display: block;
+}
+
+nav {
+    display: flex;
+    justify-content: right;
+    flex-wrap: wrap;
+    color: #FFEEDE;
+    padding: 0.5rem;
+}
+
+nav a {
+    display: block;
+    color: #ff642f;
+    padding: 0.1rem 1.4rem;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: "Comic Sans MS";
+    font-size: 1.5rem;
+}
+
+.knap {
+    display: block;
+    color: #ff642f;
+    padding: 0.8rem 1.4rem;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: "Comic Sans MS";
+    font-size: 1.5rem;
+}
+
+a:hover {
+    color: #C93A0C;
+    transform: translateY(2px);
+}
+
+
+h1 {
+    font-size: 2.3rem;
+    text-align: center;
+    color: #ff642f;
+    font-family: "Comic Sans MS";
+}
+
+
+
+h2 {
+    font-size: 1.5rem;
+    font-family: "Comic Sans MS";
+    color: #ff642f;
+    text-align: center;
+}
+
+
+
+p {
+    text-align: left;
+    font-family: "Comic Sans MS";
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+
+
+hr {
+    width: 100%;
+    border: none;
+    border-top: 0.2rem solid #C93A0C;
+    margin: 0.5rem auto;
+    padding: 0.5rem;
+
+}
+
+.boks{
+    font-family: "Comic Sans MS";
+}
+
+
+.boks p {
+    color: #845024;
+}
+.boks h2{
+    color: #ff642f;
+}
+
+.introduktion{
+    width: calc(100% - 2rem);
+    max-width: 53.125rem;
+    border-radius: 0.5rem;
+    background-color: #ffeede;
+    padding: 1.2rem;
+    margin: 3rem auto;
+}
+
+.information{
+    width: calc(100% - 2rem);
+    max-width: 53.125rem;
+    margin: 3rem auto;
+    padding: 1.2rem;
+    background-color: #ffeede;
+    border-radius: 0.5rem;
+}
+
+
+.radar-container{
+    width: calc(100% - 2rem);
+    max-width: 53.125rem;
+    margin: 3rem auto;
+    padding: 1.2rem;
+    background-color: #ffeede;
+    border-radius: 0.5rem;
+}
+
+.radar-filtre {
+    display: grid;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 0.2rem;
+    font-weight: bold;
+}
+
+
+input, select{
+    width: 100%;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 1px solid #F0D3B5;
+    border-radius: 0.2rem;
+    background-color: #FFF8F0;
+    margin-bottom: 0.8rem;
+}
+
+
+
+input:focus, select:focus {
+    outline: none;
+    border: 1px solid #85460f;
+}
+
+
+
+
+/* AI kode start. community.html*/
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* Baggrunden på slideren */
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+    border-radius: 34px;
+}
+
+/* Den hvide cirkel indeni */
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: .4s;
+    border-radius: 50%;
+}
+
+/* Skift baggrundsfarve når den er slået til */
+input:checked + .slider {
+    background-color: #2196F3;
+}
+
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+/*AI kode slut*/
+
+
+
+/* Community.html */
+.karakter-label {
+    display: grid;
+    gap: 0.8rem;
+    margin: 1rem 0;
+}
+
+.karakter-label input {
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.fejl p {
+    margin: 0.4rem 0 0;
+    color: #B3261E;
+    font-size: 0.8rem;
+}
+
+
+.resultat {
+    display: grid;
+    gap: 0.8rem;
+    margin: 0.8rem 0 1rem;
+}
+
+.score-boks {
+    display: grid;
+    gap: 0.8rem;
+    margin: 0.8rem 0 1rem;
+}
+
+
+
+
+.anmeldelser {
+    width: calc(100% - 2rem);
+    max-width: 53.125rem;
+    margin: 3rem auto;
+    padding: 1.2rem;
+    background-color: #ffeede;
+    border-radius: 0.5rem;
+
+}
+
+
+
+.bmoTal {
+    width: 100%;
+    margin: 1rem auto;
+    padding: 1.2rem;
+    text-align: center;
+    border-radius: 1rem;
+    background: #ff642f;
+    color: #FFF8F0;
+}
+
+.bmoTal h2 {
+    color: #FFF8F0;
+}
+
+.gnsBmo {
+    width: 100%;
+    margin: 1rem auto;
+    padding: 1.2rem;
+    text-align: center;
+    border-radius: 1rem;
+    background: #FFF8F0;
+    color: #ff642f;
+}
+
+.tal {
+    display: block;
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.tal-tekst {
+    font-size: 1rem;
+}
+
+#commitBtn{
+    flex: 1;
+    max-width:180px;
+    min-height: 48px;
+    padding: 0.5rem 1.5rem;
+    background-color: #FFF8F0;
+    color: #85460f;
+    border: 2px solid #845024;
+    border-radius: 0.8rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+#commitBtn:hover{
+    background-color: rgba(167, 107, 61, 0.42);
+    transform: translateY(-2px);
+}
+
+#sendKnap{
+    flex: 1;
+    max-width:180px;
+    min-height: 48px;
+    padding: 0.5rem 1.5rem;
+    background-color: #FFF8F0;
+    color: #85460f;
+    border: 2px solid #845024;
+    border-radius: 0.8rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+#sendKnap:hover{
+    background-color: rgba(167, 107, 61, 0.42);
+    transform: translateY(-2px);
+}
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+    margin: 2rem 0;
+}
+
+.tab {
+    flex: 1;
+    max-width:180px;
+    min-height: 48px;
+    padding: 0.8rem 1.5rem;
+    background-color: #FFF8F0;
+    color: #85460f;
+    border: 2px solid #845024;
+    border-radius: 0.8rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.tab:hover {
+    background-color: rgba(167, 107, 61, 0.42);
+    transform: translateY(-2px);
+}
+
+.tab.active {
+    background-color: #845024;
+    color: #FFEEDE;
+    border: 1px solid #FFEEDE;
+}
+
+#tabel {
+    width: 100%;
+    margin: 2rem auto;
+}
+
+.tabel-ramme {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #FFF8F0;
+    border-radius: 1rem;
+    padding: 1rem;
+    overflow-x: auto;
+}
+
+
+.beregning {
+    width: calc(100% - 2rem);
+    max-width: 850px;
+    margin: 0.3rem auto;
+    background-color: #ffeede;
+    border: 1px solid #845024;
+    border-radius: 0.2rem;
+}
+
+.beregning-dropdown summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: #F5A033;
+    color: #FFEEDE;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+}
+
+.beregning-dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.beregning-dropdown .pil {
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+.beregning-dropdown[open] .pil {
+    transform: rotate(180deg);
+}
+
+.scoreBeregning {
+    padding: 1rem;
+}
+
+.scoreBeregning h2 {
+    margin-top: 1.5rem;
+}
+
+.tal {
+    display: block;
+    font-size: 2.6rem;
+}
+
+.gnsBMO .tal {
+    color: #ffab3d;
+}
+
+.tal-tekst {
+    font-size: 1rem;
+}
+
+.scoreBeregning h2 {
+    margin-top: 0.8rem;
+}
+
+.bmoFormel {
+    background: #ffeede;
+    border-radius: 0.5rem;
+    padding: 2rem;
+}
+
+.kitFormel {
+    background: #ffeede;
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+
+.anmeldelsesSektion h2{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+
+.kitBoks {
+    width: calc(100% - 2rem);
+    max-width: 850px;
+    margin: 1.5rem auto;
+    padding: 1.2rem;
+    background-color: #ffeede;
+    border: 1px solid #845024;
+    border-radius: 0.2rem;
+}
+
+
+
+.kilde footer {
+    max-width: 850px;
+    margin: auto;
+    padding: 1.5rem;
+    background-color: #ffeede;
+}
+
+.bodyCommunity{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.C-boks1 {
+    width: calc(100% - 2rem);
+    max-width: 53.125rem;
+    margin: 3rem auto;
+    padding: 1.2rem;
+    background-color: #ffeede;
+    border-radius: 0.5rem;
+}
+
+.C-boks2{
+    width: calc(100% - 2rem);
+    max-width: 53.125rem;
+    margin: 3rem auto;
+    padding: 1.2rem;
+    background-color: #ffeede;
+    border-radius: 0.5rem;
+}
+
+.C-boks3{
+    width: calc(100% - 2rem);
+    max-width: 53.125rem;
+    margin: 3rem auto;
+    padding: 1.2rem;
+    background-color: #ffeede;
+    border-radius: 0.5rem;
+}
+
+.bageri-kort{
+    color: #845024;
+    padding: 2rem;
+    background-color: #FFF8F0;
+    border: none;
+    border-radius: 1rem;
+    margin: 4rem;
+}
+
+.bageri-kort p {
+    font-size: 1.2rem;
+}
+.reviews-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    flex-wrap: nowrap;
+}
+.review-card{
+    color: #845024;
+    padding: 2rem;
+    background-color: #FFF8F0;
+    border: none;
+    border-radius: 1rem;
+    margin: 4rem;
+}
+
+#reviewTekst{
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+/* Community - Radar chart */
+
+/* Placering af inputfelter og radar chart ved siden af hinanden. */
+.community-layout {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+}
+
+/* Bestemmer størrelsen på vores formular. */
+.bageriDropdown {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Bestemmer størrelsen og placeringen af vores radar chart. */
+.bmoRadarBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    max-width: 450px;
+    height: 350px;
+    position: relative;
+}
+
+/* Responsivt design til mobilvisning. */
+@media screen and (max-width: 767px) {
+    h1 { font-size: 1.8rem;
+    }
+
+    h2 { font-size: 1.3rem;
+    }
+
+    .hero-header { padding: 1rem;
+    }
+
+    .hero-header img { width: 4rem; height: 4rem;
+    }
+
+    nav { justify-content: center;
+    }
+
+    nav a { font-size: 1.1rem; padding: 0.3rem 0.8rem;
+    }
+
+    .knap { font-size: 1.1rem; padding: 0.6rem 1rem;
+    }
+
+    .introduktion,
+    .information,
+    .radar-container,
+    .anmeldelser,
+    .C-boks1,
+    .C-boks2,
+    .C-boks3 {
+        margin: 1.5rem auto;
+        padding: 1rem;
+    }
+    .reviews-container {
+        grid-template-columns: 1fr;
+    }
+    .review-card,
+    .bageri-kort {
+        margin: 1rem 0;
+        padding: 1.2rem;
+    }
+
+    #reviewTekst {
+        font-size: 1.1rem;
+    }
+
+    .bageri-kort p {
+        font-size: 1rem;
+    }
+
+    .tabs {
+        gap: 0.4rem;
+    }
+
+    .tab {
+        padding: 0.5rem 0.6rem; font-size: 1rem;
+    }
+
+    .tal {
+        font-size: 2rem;
+    }
+    .bmoFormel {
+        padding: 1rem;
+    }
+    .beregning-dropdown summary{
+        font-size: 1rem;
+    }
+
+    .bmoRadarBox {
+        width: 100%;
+        max-width: 100%;
+        height: 300px;
+        flex:auto;
+    }
+
+    .community-layout {
+        flex-direction: column;
+    }
+
+    .bageriDropdown {
+        width: 100%;
+        flex: auto;
+    }
+
+    .karakter-label {
+        display: grid;
+        gap: 0.8rem;
+        margin: 1rem 0 0.4rem;
+    }
+    .karakter-label input{
+        text-align: center;
+        font-size: 1.2rem;
+        font-weight: bold;
+    }
+    .fejl {
+        margin: 0.4rem 0 0;
+        color: #B3261E;
+        font-size: 0.5rem;
+    }
+    .resultat {
+        display: grid;
+        gap: 0.8rem;
+        margin: 0.7rem 0 1rem;
+    }
+}
+
+.radar-layout {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.radar-filtre,
+.ai-filtre {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    gap: 1rem;
+}
+
+.radar-filtre label,
+.ai-filtre label {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.radar-filtre select,
+.ai-filtre select {
+    width: 100%;
+    margin: 0;
+}
+
+#bmoRadar,
+#bmoRadarAI {
+    max-width: 400px;
+    max-height: 350px;
+    margin: 0;
+}
+
+.priority-layout {
+    max-width: 450px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#priorityRadar {
+    max-height: 350px;
+}
+
+
+@media screen and (max-width: 767px) {
+    .radar-layout {
+        flex-direction: column;
+    }
+
+    .radar-filtre,
+    .ai-filtre {
+        width: 100%;
+    }
+}
